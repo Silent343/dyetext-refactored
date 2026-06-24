@@ -1,0 +1,113 @@
+{
+  "option": {
+    "home": "Inicio",
+    "monitoring": "Monitoreo",
+    "maintenance": "Mantenimiento",
+    "data-analytics": "Datos Analiticos",
+    "categories": "Notificaciones",
+    "assign-user": "Asignar Usuario",
+    "tasks": "Tareas Planificadas",
+    "maintenances": "Cronograma de Mantenimiento"
+  },
+  "authoring-phrase": {
+    "intro": "Hecho con",
+    "use": "utilizando",
+    "author": "por el Equipo de Desarrollo de {brand}"
+  },
+  "home": {
+    "lastest-alerts": "Alertas recientes",
+    "view-more": "Ver más",
+    "healthy-machines": "Máquinas en buen estado",
+    "total-machines": "Total de máquinas",
+    "overall-m-h": "Salud general de las máquinas",
+    "status": "Estado",
+    "machine-insights": "Información de máquinas"
+  },
+  "welcome-to": "Bienvenido a",
+  "machine": "Máquina",
+  "monitoring": {
+    "status": "Estado",
+    "floor": "Piso",
+    "zone": "Zona",
+    "name": "Nombre",
+    "number": "Número",
+    "date-installation": "Fecha de instalación",
+    "register": "Registrar",
+    "asset-type": "Tipo de activo",
+    "available-machines": "Máquinas disponibles",
+    "last-activity": "Última actividad",
+    "featured-machines": "Máquinas destacadas"
+  },
+  "machine-configuration": {
+    "title": "Configuración de Máquina",
+    "protocol": "Protocolo de Conexión",
+    "updateFrequency": "Frecuencia de Actualización (s)",
+    "testConnection": "Probar Conexión",
+    "connectionSuccess": "¡Conexión exitosa!",
+    "connectionFailure": "Fallo en la conexión",
+    "connectionDetails": "Detalles de la conexión",
+    "continue": "Continuar"
+  },
+  "alertSystem": {
+    "notification": "Notificación",
+    "notifications": "Notificaciones",
+    "message": "Mensaje",
+    "dateTime": "Fecha y hora",
+    "textilMachine": "Máquina textil",
+    "markAsRead": "Leida",
+    "created": "Notificación creada",
+    "deleted": "Notificación eliminada"
+  },
+  "assignUser": {
+    "title": "Administrar Usuarios",
+    "email": "Email",
+    "phone": "Telefono",
+    "startDate": "DIa de Inicio",
+    "plant": "Planta",
+    "role": "Rol",
+    "permission": "Permisos",
+    "add": "Agregar Usuario",
+    "edit": "Editar Usuario",
+    "delete": "Eliminar Usuario"
+  },
+  "maintenance": {
+    "estimated-failure": "Estimated time to Failure",
+    "days": "days",
+    "asset": "Asset",
+    "current-status": "Current Operating Status",
+    "time-spent": "Time spent",
+    "daily-metrics": "Daily Metrics",
+    "day-progress": "Day's Progress",
+    "failure-rate": "Failure Rate",
+    "history": "History",
+    "production-status": "Production Status",
+    "responsible-person": "Responsible Person",
+    "vibration": "Vibration",
+    "temperature": "Temperature",
+    "energy": "Energy",
+    "speed": "Speed",
+    "detail": "Detail"
+  },
+  "analytics": {
+    "graphA": "Gráfico A: Tasa de Fallos por Máquina",
+    "graphB": "Gráfico B: Cantidad de Fallas por Máquina",
+    "graphC": "Gráfico C: Cantidad de Tareas por Estado",
+    "graphD": "Gráfico D: Notificaciones a lo Largo del Tiempo",
+    "legendTitle": "Leyenda",
+    "legendA": "Porcentaje de fallos detectados por cada máquina.",
+    "legendB": "Número total de fallas registradas por máquina.",
+    "legendC": "Distribución de tareas según su estado actual.",
+    "legendD": "Cantidad de notificaciones generadas a lo largo del tiempo."
+  },
+  "on": "On",
+  "off": "Off",
+  "new": "Nuevo",
+  "add": "Agregar",
+  "password": "Contraseña",
+  "is-required": "es requerido",
+  "username": "Nombre de usuario",
+  "signup": "Registrarse",
+  "signupTxt": "Por favor, ingrese la información requerida para registrarse.",
+  "signIn": "Iniciar sesión",
+  "signInTxt": "Por favor, ingrese la información requerida para iniciar sesión."
+}

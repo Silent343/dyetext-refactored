@@ -1,0 +1,399 @@
+{
+  "user-cards": [
+    {
+      "id": "card-001",
+      "number_card": "4111 1111 1111 1111",
+      "expiration_date": "12/27",
+      "cvv": "123",
+      "user_name": "Carlos Méndez",
+      "country": "Perú"
+    },
+    {
+      "id": "card-002",
+      "number_card": "5500 0000 0000 0004",
+      "expiration_date": "08/26",
+      "cvv": "321",
+      "user_name": "Ana Quispe",
+      "country": "Perú"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-001",
+      "name": "Carlos Méndez",
+      "email": "carlos.mendez@dyetex.com",
+      "phone": "941234056",
+      "start_date": "2024-01-15",
+      "plant": "Planta Norte",
+      "role": "Supervisor",
+      "permission": "monitoreo",
+      "card_id": "card-001",
+      "subscription_active": true
+    },
+    {
+      "id": "user-002",
+      "name": "Ana Quispe",
+      "email": "ana.quispe@dyetex.com",
+      "phone": "953412423",
+      "start_date": "2024-02-10",
+      "plant": "Planta Sur",
+      "role": "Técnico",
+      "permission": "reportes",
+      "card_id": "card-002",
+      "subscription_active": true
+    },
+    {
+      "id": "user-003",
+      "name": "Ricardo Torres",
+      "email": "ricardo.torres@dyetex.com",
+      "phone": "904213590",
+      "start_date": "2024-03-05",
+      "plant": "Planta Este",
+      "role": "Técnico",
+      "permission": "monitoreo",
+      "card_id": "",
+      "subscription_active": false
+    },
+    {
+      "id": "user-004",
+      "name": "Julia Flores",
+      "email": "julia.flores@dyetex.com",
+      "phone": "958230123",
+      "start_date": "2024-04-20",
+      "plant": "Planta Norte",
+      "role": "Operario",
+      "permission": "monitoreo",
+      "card_id": "",
+      "subscription_active": false
+    },
+    {
+      "id": "user-005",
+      "name": "Miguel Paredes",
+      "email": "miguel.paredes@dyetex.com",
+      "phone": "960234064",
+      "start_date": "2024-05-01",
+      "plant": "Planta Sur",
+      "role": "Técnico",
+      "permission": "reportes",
+      "card_id": "",
+      "subscription_active": false
+    },
+    {
+      "username": "gataasg243@gmail.com",
+      "password": "12345678",
+      "id": "2SqISav"
+    }
+  ],
+  "machines_information": [
+    {
+      "id": "mi-001",
+      "time_spent": "03:10:00",
+      "day_progress": 82.3,
+      "failure_rate": 1.8,
+      "amount_failure": 2,
+      "user_id": "user-001",
+      "temperature": 68.5,
+      "vibration": 0.4,
+      "energy": 220.3,
+      "speed": 1200,
+      "production_status": "operational",
+      "asset_type": "Tejedora",
+      "machine_name": "Tejedora Alfa",
+      "machine_id": "tm-001",
+      "installation_date": "2022-03-15"
+    },
+    {
+      "id": "mi-002",
+      "time_spent": "00:45:00",
+      "day_progress": 30,
+      "failure_rate": 0.5,
+      "amount_failure": 0,
+      "user_id": "user-001",
+      "temperature": 58.1,
+      "vibration": 0.3,
+      "energy": 145,
+      "speed": 900,
+      "production_status": "maintenance",
+      "asset_type": "Tejedora",
+      "machine_name": "Tejedora Beta",
+      "machine_id": "tm-002",
+      "installation_date": "2021-08-10"
+    },
+    {
+      "id": "mi-003",
+      "time_spent": "04:20:00",
+      "day_progress": 90.1,
+      "failure_rate": 3.2,
+      "amount_failure": 4,
+      "user_id": "user-002",
+      "temperature": 78.9,
+      "vibration": 0.6,
+      "energy": 310.7,
+      "speed": 1100,
+      "production_status": "critical",
+      "asset_type": "Tintora",
+      "machine_name": "Tintora Gamma",
+      "machine_id": "tm-003",
+      "installation_date": "2023-01-05"
+    },
+    {
+      "id": "mi-004",
+      "time_spent": "01:50:00",
+      "day_progress": 60.5,
+      "failure_rate": 1,
+      "amount_failure": 1,
+      "user_id": "user-002",
+      "temperature": 0,
+      "vibration": 0,
+      "energy": 0,
+      "speed": 0,
+      "production_status": "offline",
+      "asset_type": "Acabadora",
+      "machine_name": "Acabadora Delta",
+      "machine_id": "tm-004",
+      "installation_date": "2020-11-23"
+    },
+    {
+      "id": "mi-005",
+      "time_spent": "02:00:00",
+      "day_progress": 70,
+      "failure_rate": 2,
+      "amount_failure": 2,
+      "user_id": "user-003",
+      "temperature": 52.3,
+      "vibration": 0.2,
+      "energy": 180.4,
+      "speed": 1050,
+      "production_status": "operational",
+      "asset_type": "Cortadora",
+      "machine_name": "Cortadora Épsilon",
+      "machine_id": "tm-005",
+      "installation_date": "2022-07-19"
+    },
+    {
+      "id": "mi-006",
+      "time_spent": "05:00:00",
+      "day_progress": 95,
+      "failure_rate": 4.5,
+      "amount_failure": 5,
+      "user_id": "user-003",
+      "temperature": 71.2,
+      "vibration": 0.7,
+      "energy": 295.5,
+      "speed": 980,
+      "production_status": "critical",
+      "asset_type": "Tintora",
+      "machine_name": "Tintora Zeta",
+      "machine_id": "tm-006",
+      "installation_date": "2023-06-12"
+    }
+  ],
+  "textile_machines": [
+    {
+      "id": "tm-001",
+      "machine_information_id": "mi-001",
+      "name": "Tejedora Alfa",
+      "asset_type": "Tejedora",
+      "status": "Operational",
+      "number_machine": "WM-1001",
+      "floor": "1",
+      "zone": "Ala Norte",
+      "date_installation": "2022-03-15"
+    },
+    {
+      "id": "tm-002",
+      "machine_information_id": "mi-002",
+      "name": "Tejedora Beta",
+      "asset_type": "Tejedora",
+      "status": "Under Maintenance",
+      "number_machine": "KM-2020",
+      "floor": "2",
+      "zone": "Ala Este",
+      "date_installation": "2021-08-10"
+    },
+    {
+      "id": "tm-003",
+      "machine_information_id": "mi-003",
+      "name": "Tintora Gamma",
+      "asset_type": "Tintora",
+      "status": "Critical",
+      "number_machine": "DM-3305",
+      "floor": "1",
+      "zone": "Sector Sur",
+      "date_installation": "2023-01-05"
+    },
+    {
+      "id": "tm-004",
+      "machine_information_id": "mi-004",
+      "name": "Acabadora Delta",
+      "asset_type": "Acabadora",
+      "status": "Offline",
+      "number_machine": "FM-4487",
+      "floor": "3",
+      "zone": "Ala Oeste",
+      "date_installation": "2020-11-23"
+    },
+    {
+      "id": "tm-005",
+      "machine_information_id": "mi-005",
+      "name": "Cortadora Épsilon",
+      "asset_type": "Cortadora",
+      "status": "Operational",
+      "number_machine": "CM-7789",
+      "floor": "2",
+      "zone": "Pasillo Central",
+      "date_installation": "2022-07-19"
+    },
+    {
+      "id": "tm-006",
+      "machine_information_id": "mi-006",
+      "name": "Tintora Zeta",
+      "asset_type": "Tintora",
+      "status": "Critical",
+      "number_machine": "DM-6610",
+      "floor": "1",
+      "zone": "Sector Sur",
+      "date_installation": "2023-06-12"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-001",
+      "machine_id": "tm-001",
+      "machine_name": "Tejedora Alfa",
+      "description": "Revisión mensual del motor principal y calibración de tensión de hilos",
+      "status": "pending",
+      "priority": "high",
+      "assigned_to": "user-001",
+      "due_date": "2025-07-20"
+    },
+    {
+      "id": "task-002",
+      "machine_id": "tm-002",
+      "machine_name": "Tejedora Beta",
+      "description": "Cambio de filtros de lubricación y reemplazo de correas desgastadas",
+      "status": "in_progress",
+      "priority": "medium",
+      "assigned_to": "user-002",
+      "due_date": "2025-07-18"
+    },
+    {
+      "id": "task-003",
+      "machine_id": "tm-003",
+      "machine_name": "Tintora Gamma",
+      "description": "Inspección de sistema de calefacción — temperatura fuera de rango crítico",
+      "status": "pending",
+      "priority": "critical",
+      "assigned_to": "user-001",
+      "due_date": "2025-07-15"
+    },
+    {
+      "id": "task-004",
+      "machine_id": "tm-004",
+      "machine_name": "Acabadora Delta",
+      "description": "Diagnóstico de falla eléctrica — máquina offline desde el 14/07",
+      "status": "pending",
+      "priority": "high",
+      "assigned_to": "user-003",
+      "due_date": "2025-07-16"
+    },
+    {
+      "id": "task-005",
+      "machine_id": "tm-005",
+      "machine_name": "Cortadora Épsilon",
+      "description": "Afilado de cuchillas y ajuste de presión de corte",
+      "status": "completed",
+      "priority": "medium",
+      "assigned_to": "user-002",
+      "due_date": "2025-07-10"
+    },
+    {
+      "id": "task-006",
+      "machine_id": "tm-006",
+      "machine_name": "Tintora Zeta",
+      "description": "Purga de sistema de tintura y reemplazo de válvulas de control",
+      "status": "in_progress",
+      "priority": "critical",
+      "assigned_to": "user-001",
+      "due_date": "2025-07-17"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-001",
+      "message": "Temperatura crítica detectada — Tintora Gamma (78.9°C). Umbral superado.",
+      "date_time": "2025-07-14T09:15:00",
+      "machine_id": "tm-003",
+      "machine_name": "Tintora Gamma",
+      "severity": "critical",
+      "mark_as_read": false
+    },
+    {
+      "id": "notif-002",
+      "message": "Tintora Zeta reporta vibración inusual (0.7 Hz). Revisar rodamientos.",
+      "date_time": "2025-07-14T10:30:00",
+      "machine_id": "tm-006",
+      "machine_name": "Tintora Zeta",
+      "severity": "warning",
+      "mark_as_read": false
+    },
+    {
+      "id": "notif-003",
+      "message": "Acabadora Delta desconectada. Sin señal desde las 08:00.",
+      "date_time": "2025-07-14T11:02:00",
+      "machine_id": "tm-004",
+      "machine_name": "Acabadora Delta",
+      "severity": "critical",
+      "mark_as_read": true
+    },
+    {
+      "id": "notif-004",
+      "message": "Tejedora Beta ingresó a modo mantenimiento programado.",
+      "date_time": "2025-07-13T14:30:00",
+      "machine_id": "tm-002",
+      "machine_name": "Tejedora Beta",
+      "severity": "info",
+      "mark_as_read": true
+    },
+    {
+      "id": "notif-005",
+      "message": "Consumo energético de Tintora Gamma supera el 30% del límite diario.",
+      "date_time": "2025-07-14T12:15:00",
+      "machine_id": "tm-003",
+      "machine_name": "Tintora Gamma",
+      "severity": "warning",
+      "mark_as_read": false
+    },
+    {
+      "id": "notif-006",
+      "message": "Mantenimiento de Tejedora Alfa completado con éxito.",
+      "date_time": "2025-07-12T16:45:00",
+      "machine_id": "tm-001",
+      "machine_name": "Tejedora Alfa",
+      "severity": "info",
+      "mark_as_read": true
+    },
+    {
+      "id": "notif-007",
+      "message": "Nueva tarea crítica asignada: Inspección de Tintora Gamma (Vence 15/07).",
+      "date_time": "2025-07-14T13:05:00",
+      "machine_id": "tm-003",
+      "machine_name": "Tintora Gamma",
+      "severity": "warning",
+      "mark_as_read": false
+    }
+  ],
+  "profiles": [
+    {
+      "id": "profile-001",
+      "full_name": "Carlos Méndez",
+      "email": "carlos.mendez@dyetex.com",
+      "phone": "941234056",
+      "role": "Supervisor de Planta",
+      "plant": "Planta Norte",
+      "membership_active": true,
+      "theme": "dark",
+      "avatar_initials": "CM"
+    }
+  ]
+}

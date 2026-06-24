@@ -1,0 +1,11 @@
+{
+  "/api/v1/assets/textile-machines": "/textile_machines",
+  "/api/v1/assets/textile-machine/machine-informations": "/machines_information",
+  "/api/v1/users/textiles-machine": "/users",
+  "/api/v1/subscription/user/payment-cards": "/user-cards",
+  "/api/v1/monitoring/textiles-machine/notification": "/notifications",
+  "/api/v1/designandplanning/textiles-machine/tasks": "/tasks",
+  "/api/v1/profiles": "/profiles",
+  "/api/v1/authentication/sign-in": "/users/user-001",
+  "/api/v1/authentication/sign-up": "/users"
+}

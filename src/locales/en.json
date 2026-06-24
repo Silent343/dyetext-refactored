@@ -1,0 +1,113 @@
+{
+  "option": {
+    "home": "Home",
+    "monitoring": "Monitoring",
+    "maintenance": "Maintenance",
+    "data-analytics": "Data Analytics",
+    "categories": "Notifications",
+    "assign-user": "Assign User",
+    "tasks": "Planning Tasks",
+    "maintenances": "Maintenance Schedule"
+  },
+  "authoring-phrase": {
+    "intro": "Made with",
+    "use": "using",
+    "author": "by {brand} Developer Team"
+  },
+  "home": {
+    "lastest-alerts": "Lastest Alerts",
+    "view-more": "View more",
+    "healthy-machines": "Healthy Machines",
+    "total-machines": "Total Machines",
+    "overall-m-h": "Overall Machine Health",
+    "status": "Status",
+    "machine-insights": "Machine Insights"
+  },
+  "welcome-to": "Welcome to",
+  "machine": "Machine",
+  "monitoring": {
+    "status": "Status",
+    "floor": "Floor",
+    "zone": "Zone",
+    "name": "Name",
+    "number": "Number",
+    "date-installation": "Date Installation",
+    "register": "Register",
+    "asset-type": "Asset Type",
+    "available-machines": "Available Machines",
+    "last-activity": "Last activity",
+    "featured-machines": "Featured Machines"
+  },
+  "machine-configuration": {
+    "title": "Machine Configuration",
+    "protocol": "Connection Protocol",
+    "updateFrequency": "Update Frequency (s)",
+    "testConnection": "Test Connection",
+    "connectionSuccess": "Connection Successful!",
+    "connectionFailure": "Connection Failed",
+    "connectionDetails": "Connection Details",
+    "continue": "Continue"
+  },
+  "alertSystem": {
+    "notification": "Notification",
+    "notifications": "Notifications",
+    "message": "Message",
+    "dateTime": "Date & Time",
+    "textilMachine": "Textil Machine",
+    "markAsRead": "Read",
+    "created": "Notification created",
+    "deleted": "Notification deleted"
+  },
+  "assignUser": {
+    "title": "Manage Users",
+    "email": "Email",
+    "phone": "Phone",
+    "startDate": "Start Date",
+    "plant": "Plant",
+    "role": "Role",
+    "permission": "Permissions",
+    "add": "Add User",
+    "edit": "Edit User",
+    "delete": "Delete User"
+  },
+  "maintenance": {
+    "estimated-failure": "Estimated time to Failure",
+    "days": "days",
+    "asset": "Asset",
+    "current-status": "Current Operating Status",
+    "time-spent": "Time spent",
+    "daily-metrics": "Daily Metrics",
+    "day-progress": "Day's Progress",
+    "failure-rate": "Failure Rate",
+    "history": "History",
+    "production-status": "Production Status",
+    "responsible-person": "Responsible Person",
+    "vibration": "Vibration",
+    "temperature": "Temperature",
+    "energy": "Energy",
+    "speed": "Speed",
+    "detail": "Detail"
+  },
+  "analytics": {
+    "graphA": "Chart A: Failure Rate per Machine",
+    "graphB": "Chart B: Number of Failures per Machine",
+    "graphC": "Chart C: Number of Tasks by Status",
+    "graphD": "Chart D: Notifications Over Time",
+    "legendTitle": "Legend",
+    "legendA": "Percentage of failures detected by each machine.",
+    "legendB": "Total number of failures recorded per machine.",
+    "legendC": "Distribution of tasks by their current status.",
+    "legendD": "Number of notifications generated over time."
+  },
+  "on": "On",
+  "off": "Off",
+  "new": "New",
+  "add": "Add",
+  "password": "Password",
+  "is-required": "is required",
+  "username": "Username",
+  "signup": "Sign Up",
+  "signupTxt": "Please enter the required information to sign up.",
+  "signIn": "Sign In",
+  "signInTxt": "Please enter the required information to sign in."
+}
